@@ -11,3 +11,7 @@
 [CSV に SELECT / UPDATE クエリを実行できる VS Code の拡張機能「Rainbow CSV」](https://kakakakakku.hatenablog.com/entry/2018/11/29/112502)
 
 [VSCode(Visual Studio Code)をメモ帳として使える拡張機能「VSNotes」が便利そう](https://www.karelie.net/vscode-notes/)
+
+### Tips
+
+[VS CodeでJavascriptの型判定を行う](https://qiita.com/dbgso/items/137237a0d14503bc3daa)
