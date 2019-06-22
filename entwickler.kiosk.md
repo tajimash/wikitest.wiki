@@ -1,0 +1,1 @@
+[entwickler.kiosk](https://entwickler.de/kiosk)
