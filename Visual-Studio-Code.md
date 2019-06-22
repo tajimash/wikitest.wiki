@@ -2,6 +2,8 @@
 
 [Visual Studio Codeのうれしい機能を使いこなして、初心者を最速で脱出する！《VScode実践入門》](https://employment.en-japan.com/engineerhub/entry/2019/06/21/103000)
 
+[Visual Studio Codeの使い方、基本の「キ」 (1/6)](https://www.atmarkit.co.jp/ait/articles/1507/10/news028.html)
+
 ## Remote Development with VS Code
 [Dockerで立ち上げた開発環境をVS Codeで開く!](https://qiita.com/yoskeoka/items/01c52c069123e0298660)
 
