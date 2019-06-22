@@ -1,2 +1,1 @@
-普通のエンジニアが10年でニュータイプや超サイヤ人になれるのか？
-https://speakerdeck.com/araitakeshi/pu-tong-falseenziniaga10nian-deniyutaipuyachao-saiyaren-ninarerufalseka
+[普通のエンジニアが10年でニュータイプや超サイヤ人になれるのか？](https://speakerdeck.com/araitakeshi/pu-tong-falseenziniaga10nian-deniyutaipuyachao-saiyaren-ninarerufalseka?slide=102)
