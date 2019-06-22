@@ -15,3 +15,5 @@
 ### Tips
 
 [VS CodeでJavascriptの型判定を行う](https://qiita.com/dbgso/items/137237a0d14503bc3daa)
+
+[VSCode内でテキスト比較（diff）する3つの方法](https://haniwaman.com/vscode-diff/)
