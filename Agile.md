@@ -1,0 +1,1 @@
+[「嫌われない」を諦めない / Never give up avoiding to be hated](https://speakerdeck.com/ykmc09/never-give-up-avoiding-to-be-hated)
