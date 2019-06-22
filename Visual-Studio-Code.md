@@ -2,3 +2,12 @@
 
 [Visual Studio Codeのうれしい機能を使いこなして、初心者を最速で脱出する！《VScode実践入門》](https://employment.en-japan.com/engineerhub/entry/2019/06/21/103000)
 
+## Remote Development with VS Code
+[Dockerで立ち上げた開発環境をVS Codeで開く!](https://qiita.com/yoskeoka/items/01c52c069123e0298660)
+
+## Extention
+[VSCode (Visual Studio Code)で簡単に履歴・バックアップが取れる拡張機能「Local History」が便利](https://www.karelie.net/vscode-backup-local-history/)
+
+[CSV に SELECT / UPDATE クエリを実行できる VS Code の拡張機能「Rainbow CSV」](https://kakakakakku.hatenablog.com/entry/2018/11/29/112502)
+
+[VSCode(Visual Studio Code)をメモ帳として使える拡張機能「VSNotes」が便利そう](https://www.karelie.net/vscode-notes/)
