@@ -1,0 +1,1 @@
+[一休.comでの開発組織改善の取り組みとこれから /improve-ikyu-devlove-x](https://speakerdeck.com/kensuketanaka/improve-ikyu-devlove-x)
