@@ -22,8 +22,8 @@ https://www.youtube.com/watch?v=dxvSCAgnsKc
 
 [『Little Architecture Hands-On: Let’s build lean architectured ATM using multiple paradigms balancing quality and timely delivery 』](https://docs.google.com/presentation/d/1rqMgucl5a6KriqzctBZTt5IZJCC2nMhnWMHEHgS9bJk/edit#slide=id.g3d6fe4f3ba_3_73)  
 
-https://blog.cleancoder.com/uncle-bob/2016/01/04/ALittleArchitecture.html
-https://github.com/jeanCarloMachado/little-architecture
+https://blog.cleancoder.com/uncle-bob/2016/01/04/ALittleArchitecture.html  
+https://github.com/jeanCarloMachado/little-architecture  
 https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
 
 [『The Future of Authentication – WebAuthn with PHP』](https://thephp.cc/dates/2019/06/international-php-conference-spring-edition/the-future-of-authentication-webauthn-with-php)
