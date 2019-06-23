@@ -1,0 +1,1 @@
+[OculusQuest完全に理解した。 / Oculus Quest Completely Understood.](https://speakerdeck.com/nkjzm/oculus-quest-completely-understood?slide=46)
