@@ -8,3 +8,6 @@
 
 [5-principles-for-project-facilitation](https://www.slideshare.net/hiranabe/5principlesforprojectfacilitation)
 
+[エンタープライズ、アーキテクチャ、アジャイルのこれから](https://www.slideshare.net/yusuke/ss-151335121)
+
+[それはYAGNIか? それとも思考停止か?](https://www.slideshare.net/kawasima/yagni)
