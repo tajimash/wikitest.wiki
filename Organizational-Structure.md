@@ -11,3 +11,5 @@
 [エンタープライズ、アーキテクチャ、アジャイルのこれから](https://www.slideshare.net/yusuke/ss-151335121)
 
 [それはYAGNIか? それとも思考停止か?](https://www.slideshare.net/kawasima/yagni)
+
+[Dev LOVE X 2019](https://www.slideshare.net/StefanNsperling/dev-love-x-2019)
