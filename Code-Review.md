@@ -1,0 +1,1 @@
+[コードレビューが好きになるプログラミングの原則 ](https://speakerdeck.com/kakiage/kodorebiyugahao-kininarupuroguramingufalseyuan-ze)
