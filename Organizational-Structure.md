@@ -2,3 +2,6 @@
 
 [Cultural Capital Theory in Software Engineering](https://speakerdeck.com/hirokidaichi/cultural-capital-theory-in-software-engineering)
 
+[大企業アジャイルの勘所 #devlovex #devlovexd](https://www.slideshare.net/i2key/devlovex)
+
+[アジャイルな開発組織のOKRベストプラクティス＆アンチパターン](https://www.slideshare.net/YoshidaShingo/devlovexokr)
