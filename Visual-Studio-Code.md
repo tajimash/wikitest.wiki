@@ -8,6 +8,8 @@
 [Dockerで立ち上げた開発環境をVS Codeで開く!](https://qiita.com/yoskeoka/items/01c52c069123e0298660)
 
 ## Extention
+[VSCodeのオススメ拡張機能 24 選 (とTipsをいくつか)](https://qiita.com/sensuikan1973/items/74cf5383c02dbcd82234)
+
 [VSCode (Visual Studio Code)で簡単に履歴・バックアップが取れる拡張機能「Local History」が便利](https://www.karelie.net/vscode-backup-local-history/)
 
 [CSV に SELECT / UPDATE クエリを実行できる VS Code の拡張機能「Rainbow CSV」](https://kakakakakku.hatenablog.com/entry/2018/11/29/112502)
