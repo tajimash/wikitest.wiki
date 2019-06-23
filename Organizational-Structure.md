@@ -5,3 +5,6 @@
 [大企業アジャイルの勘所 #devlovex #devlovexd](https://www.slideshare.net/i2key/devlovex)
 
 [アジャイルな開発組織のOKRベストプラクティス＆アンチパターン](https://www.slideshare.net/YoshidaShingo/devlovexokr)
+
+[5-principles-for-project-facilitation](https://www.slideshare.net/hiranabe/5principlesforprojectfacilitation)
+
