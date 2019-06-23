@@ -1,0 +1,1 @@
+[明日から使えるアーキテクチャ 独立したコアレイヤパターン / independent-core-layer-pattern-phpconsen2019](https://speakerdeck.com/shin1x1/independent-core-layer-pattern-phpconsen2019)
