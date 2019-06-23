@@ -16,6 +16,8 @@
 
 [VSCode(Visual Studio Code)をメモ帳として使える拡張機能「VSNotes」が便利そう](https://www.karelie.net/vscode-notes/)
 
+[インストールするだけでVSCodeをカッコよくする拡張4つ](https://qiita.com/ksakiyama134/items/8ca98295897dc1280644)
+
 ### Tips
 
 [VS CodeでJavascriptの型判定を行う](https://qiita.com/dbgso/items/137237a0d14503bc3daa)
