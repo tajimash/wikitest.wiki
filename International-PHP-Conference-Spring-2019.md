@@ -66,5 +66,5 @@ https://github.com/thomasbley/php-lambda
 
 [『Symfony 4: A new Way to develop Applications』](https://speakerdeck.com/antonioperic/a-year-with-progressive-web-apps-number-webinale)
 
-『Build your own Neural Network – with PHP!』
+『Build your own Neural Network – with PHP!』  
 https://speakerdeck.com/noiselabs/build-your-own-neural-network-with-php
