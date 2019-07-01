@@ -1,0 +1,1 @@
+[Clean Architecture in Practice @ScalaMatsuri2019](https://speakerdeck.com/yoshiyoshifujii/clean-architecture-in-practice-at-scalamatsuri2019)
