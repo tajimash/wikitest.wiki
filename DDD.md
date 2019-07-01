@@ -1,0 +1,3 @@
+[DDD、CQRS(+ES)まわりの実装、参考ページまとめ](https://dev.classmethod.jp/planning/ddd-cqrs-summery/)
+
+[やはりお前たちのRepositoryは間違っている](https://qiita.com/mikesorae/items/ff8192fb9cf106262dbf)
