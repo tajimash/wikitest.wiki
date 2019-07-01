@@ -5,3 +5,5 @@
 [Clean Architecture in Practice @ScalaMatsuri2019](https://speakerdeck.com/yoshiyoshifujii/clean-architecture-in-practice-at-scalamatsuri2019)
 
 https://scrapbox.io/tasuwo/ソフトウェアアーキテクチャの歴史
+
+[やはりお前たちのRepositoryは間違っている](https://qiita.com/mikesorae/items/ff8192fb9cf106262dbf)
