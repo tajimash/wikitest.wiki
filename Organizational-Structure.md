@@ -15,3 +15,5 @@
 [Dev LOVE X 2019](https://www.slideshare.net/StefanNsperling/dev-love-x-2019)
 
 [OKRのこれはやってはいけない](https://www.jtrustsystem.co.jp/2019/06/26/try-okr/)
+
+[心理的安全性の構造 デブサミ2019夏 structure of psychological safety](https://www.slideshare.net/TokorotenNakayama/2019-structure-of-psychological-safety)
