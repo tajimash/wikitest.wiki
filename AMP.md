@@ -1,0 +1,1 @@
+[AMP の誤解を払拭する](https://developers-jp.googleblog.com/2019/07/amp.html)
