@@ -7,6 +7,11 @@
 ## Remote Development with VS Code
 [Dockerで立ち上げた開発環境をVS Codeで開く!](https://qiita.com/yoskeoka/items/01c52c069123e0298660)
 
+## Remote-Containers
+[VSCodeとDockerでMacにGolangの開発環境を作成する](https://dev.classmethod.jp/devenv/vscode-remote-containers-golang/)
+
+[microsoft/vscode-dev-containers](https://github.com/microsoft/vscode-dev-containers/tree/master/containers)
+
 ## Extention
 [VSCodeのオススメ拡張機能 24 選 (とTipsをいくつか)](https://qiita.com/sensuikan1973/items/74cf5383c02dbcd82234)
 
