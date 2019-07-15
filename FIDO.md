@@ -3,3 +3,5 @@
 [パスワード世界の終焉！　MS、Google、Samsung、などが大連合するFIDOとは‏？](https://funq.jp/flick/article/494901/)
 
 [Windows 10のパスワード、24カ月以内に不要へ - 阿久津良和のWindows Weekly Report](https://news.mynavi.jp/article/20190715-windows10report/)
+
+[パスワード認証に取って代わる2段階認証とその未来とは？](https://gigazine.net/news/20190715-getting-2fa-right/)
