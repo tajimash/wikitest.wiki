@@ -1,0 +1,1 @@
+[リーダブルコード要約/Digest 「The Art of Readable Code」 ](https://the-eye.eu/public/Books/IT%20Various/the_art_of_readable_code.pdf)
