@@ -1,1 +1,3 @@
-[リーダブルコード要約/Digest 「The Art of Readable Code」 ](https://the-eye.eu/public/Books/IT%20Various/the_art_of_readable_code.pdf)
+[リーダブルコード要約/Digest 「The Art of Readable Code」 ](https://gist.github.com/AKB428/b8970cea987577ec93c2)
+
+[The Art of Readable Code: Simple and Practical Techniques for Writing Better Code](https://the-eye.eu/public/Books/IT%20Various/the_art_of_readable_code.pdf)
