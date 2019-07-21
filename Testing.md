@@ -15,6 +15,10 @@
 
 [Chromeの自動操作ツール Puppeteer](https://devtab.jp/entry/internal/98)
 
+[Headless Chrome でブラウザテスト自動化入門](https://engineers.weddingpark.co.jp/?p=1059)
+
 ## Headless Chrome
 
 [ヘッドレスChromeでWebサイトのスクリーンショットを一括生成する](https://www.webopixel.net/javascript/1468.html)
+
+[ブラウザーテストが捗る！Node.jsで使えるヘッドレスChromeが便利すぎる](https://www.webprofessional.jp/headless-chrome-node-js/)
