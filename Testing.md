@@ -17,6 +17,8 @@
 
 [Headless Chrome でブラウザテスト自動化入門](https://engineers.weddingpark.co.jp/?p=1059)
 
+[Docker + docker-compose + puppeteer でスクレイピングしてみた](https://qiita.com/takayuki-miura0203/items/4fa4cdc9ef0c07a857a9)
+
 [WEB+DB PRESS Vol.109](https://gihyo.jp/magazine/wdpress/archive/2019/vol109)
 
 ## Headless Chrome
