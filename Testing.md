@@ -13,6 +13,8 @@
 
 ## Puppeteer
 
+[Puppeteer API Tip-Of-Tree](https://github.com/GoogleChrome/puppeteer/blob/master/docs/api.md)
+
 [Chromeの自動操作ツール Puppeteer](https://devtab.jp/entry/internal/98)
 
 [Headless Chrome でブラウザテスト自動化入門](https://engineers.weddingpark.co.jp/?p=1059)
