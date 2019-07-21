@@ -17,6 +17,8 @@
 
 [Headless Chrome でブラウザテスト自動化入門](https://engineers.weddingpark.co.jp/?p=1059)
 
+[WEB+DB PRESS Vol.109](https://gihyo.jp/magazine/wdpress/archive/2019/vol109)
+
 ## Headless Chrome
 
 [ヘッドレスChromeでWebサイトのスクリーンショットを一括生成する](https://www.webopixel.net/javascript/1468.html)
