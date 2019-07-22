@@ -1,3 +1,13 @@
 [さくらのエンジニアがコンテナ利用術を公開！ 〜「さくらの夕べ Docker/Kubernetesナイト」レポート](https://knowledge.sakura.ad.jp/21870/)
 
 [なぜ､Kubenetesを使う際にSecretを暗号化するのか？](https://dev.classmethod.jp/etc/k8s_secret/)
+
+[CloudNative Days Tokyo2019 メルペイのマイクロサービスの構築と運用 ](https://speakerdeck.com/tjun/cloudnative-days-tokyo2019)
+
+[KubernetesでJVMアプリを動かすための実践的ノウハウ集 / JVM on Kubernetes](https://speakerdeck.com/hhiroshell/jvm-on-kubernetes)
+
+[#CNDT2019 Cloud Native Storageが拓くDatabase on Kubernetesの未来](https://speakerdeck.com/tzkoba/number-cndt2019-cloud-native-storagegatuo-kudatabase-on-kubernetesfalsewei-lai)
+
+[Operator でどう変わる? これからのデータベース運用 / cndt2019_k8s_operator](https://speakerdeck.com/yukirii/cndt2019-k8s-operator)
+
+[Kubernetesを拡張して日々のオペレーションを自動化する](https://speakerdeck.com/ladicle/kuberneteswokuo-zhang-siteri-falseoperesiyonwozi-dong-hua-suru)
