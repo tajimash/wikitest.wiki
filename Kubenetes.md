@@ -11,3 +11,5 @@
 [Operator でどう変わる? これからのデータベース運用 / cndt2019_k8s_operator](https://speakerdeck.com/yukirii/cndt2019-k8s-operator)
 
 [Kubernetesを拡張して日々のオペレーションを自動化する](https://speakerdeck.com/ladicle/kuberneteswokuo-zhang-siteri-falseoperesiyonwozi-dong-hua-suru)
+
+[コンテナ技術やKubernetesをこれから学ぶ人に送る電子書籍](https://www.atmarkit.co.jp/ait/articles/1907/22/news020.html)
