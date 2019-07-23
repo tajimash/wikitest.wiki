@@ -1,0 +1,1 @@
+[そんなことあるんだ AWS](https://speakerdeck.com/hieki/sonnakotoarunda-aws)
