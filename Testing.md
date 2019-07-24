@@ -11,6 +11,9 @@
 
 [SeleniumからStableになったHeadless Chrome/Firefoxを使ってみる](https://qiita.com/orangain/items/6a166a65f5546df72a9d)
 
+##### Selenide
+[Selenide～Javaで超簡単・簡潔にUIテストを書く～](https://qiita.com/tatesuke/items/589e30ab9b3dc7037e26)
+
 #### Puppeteer
 
 [Puppeteer API Tip-Of-Tree](https://github.com/GoogleChrome/puppeteer/blob/master/docs/api.md)
