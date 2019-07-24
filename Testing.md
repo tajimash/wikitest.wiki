@@ -18,6 +18,8 @@
 
 [Puppeteer API Tip-Of-Tree](https://github.com/GoogleChrome/puppeteer/blob/master/docs/api.md)
 
+[E2EテストをPhantomJSから、Puppeteer + Headless Chromeへ移行しました](https://techblog.lclco.com/entry/2018/06/28/080000)
+
 [Chromeの自動操作ツール Puppeteer](https://devtab.jp/entry/internal/98)
 
 [Headless Chrome でブラウザテスト自動化入門](https://engineers.weddingpark.co.jp/?p=1059)
