@@ -1,0 +1,1 @@
+[オブジェクト指向プログラミング -- 1兆ドル規模の大失敗](https://okuranagaimo.blogspot.com/2019/07/1.html)
