@@ -15,3 +15,5 @@
 [コンテナ技術やKubernetesをこれから学ぶ人に送る電子書籍](https://www.atmarkit.co.jp/ait/articles/1907/22/news020.html)
 
 [Kubernetesの導入がクラウドネイティブなの？--金融に見る事例](https://japan.zdnet.com/article/35140296/)
+
+[Cloud Native Days Tokyo 2019/OpenStack Days Tokyo 2019に参加しました #CNDT2019](https://fringeneer.hatenablog.com/entry/2019/07/24/165255)
