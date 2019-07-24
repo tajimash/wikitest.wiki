@@ -13,3 +13,5 @@
 [Kubernetesを拡張して日々のオペレーションを自動化する](https://speakerdeck.com/ladicle/kuberneteswokuo-zhang-siteri-falseoperesiyonwozi-dong-hua-suru)
 
 [コンテナ技術やKubernetesをこれから学ぶ人に送る電子書籍](https://www.atmarkit.co.jp/ait/articles/1907/22/news020.html)
+
+[Kubernetesの導入がクラウドネイティブなの？--金融に見る事例](https://japan.zdnet.com/article/35140296/)
