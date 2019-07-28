@@ -2,9 +2,13 @@
 
 [英語を習得する利点と英語を楽しく学ぶ方法](https://yuichi-yamamoto.com/howtostudyenglish)
 
+[美しき"英語発音の女王"Yumiさんとの大阪バイブス満開英語対談](https://www.eigonodogutman.com/entry/2019/07/28/085549)
+
 #### Newsela
 
 [Newselaについて解説 [登録方法と使い方] [英語多読におすすめ]](https://yuichi-yamamoto.com/newsela)
 
 #### toeic
 [TOEICの鬼ジョイ先生のカリスマ英語をMasaRadioで堪能](https://www.eigonodogutman.com/entry/2019/07/27/131816)
+
+[過去98回TOEICで満点を取得した教師直伝！スコアUPを加速するレベル別勉強法](https://www.kandagaigo.ac.jp/kifl/contents/toeic-how-to-study)
