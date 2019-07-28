@@ -1,0 +1,1 @@
+[東京から1泊2日で行けるおすすめ温泉チャートを作りました](http://takachi.hatenablog.jp/entry/onsenchart)
