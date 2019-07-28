@@ -1,3 +1,7 @@
+[英語で学べる、英語で知識が増やせる海外のサイト10選](https://yuichi-yamamoto.com/englishwebsites)
+
+[英語を習得する利点と英語を楽しく学ぶ方法](https://yuichi-yamamoto.com/howtostudyenglish)
+
 #### Newsela
 
 [Newselaについて解説 [登録方法と使い方] [英語多読におすすめ]](https://yuichi-yamamoto.com/newsela)
