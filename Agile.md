@@ -2,6 +2,9 @@
 
 [Nonaka Scrum - The New New Product Development Game, SECI model, The US Marin and fractal organization](https://www.slideshare.net/hiranabe/nonaka-scrum-the-new-new-product-development-game-seci-model-the-us-marin-and-fractal-organization)
 
+[新卒社員研修からはじめるアジャイルソフトウェア開発チームのつくり方 ](https://www.slideshare.net/tracksrun/developers-summit2019summer)
+https://speakerdeck.com/maximum80/xin-zu-she-yuan-yan-xiu-karahasimeruasiyairusohutoueakai-fa-timufalsetukurifang
+https://codezine.jp/article/detail/11626
+
 #### book
 [アジャイル開発を加速する！ おすすめの良書19選【アジャイル・スクラム関連本特集】](https://www.seshop.com/campaign/agile?lp=coupon)
-
