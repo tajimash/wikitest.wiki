@@ -36,3 +36,6 @@
 
 #### test case
 [テストコードの書き方はわかったけどテストケースってどうやって挙げたらいいの？](https://qiita.com/tan3_sugarless/items/7bd89c92bfaac1e852e0)
+
+#### 一般社団法人IT検証産業協会(IVIA)
+[一般社団法人IT検証産業協会](https://www.ivia.or.jp/)
