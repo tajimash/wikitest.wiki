@@ -40,5 +40,7 @@
 #### 一般社団法人IT検証産業協会(IVIA)
 [一般社団法人IT検証産業協会](https://www.ivia.or.jp/)
 
+[「IT検証標準工法ガイド Ver.2.0」が公開、テストプロセスの網羅性など向上](https://codezine.jp/article/detail/11669)
+
 #### Opsgenie
 [すべてのインシデントに関する情報を集約して、チームでインシデントを管理する「Opsgenie」](https://codezine.jp/article/detail/11650)
