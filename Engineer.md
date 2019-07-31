@@ -7,3 +7,5 @@
 [[翻訳]あなたがプログラミングに向いていない10のサイン](https://qiita.com/hareku/items/4bfc48e23e83e0d300f3)
 
 [勉強会聴講：「エンジニアとしてこの先生きのこるために」](https://qiita.com/sakaizay/items/e4ae74bfecd026925e3b)
+
+[ Engineering Managerは何をする人なのか/ What are Roles of Engineering Managers?](https://speakerdeck.com/yunon_phys/what-are-roles-of-engineering-managers)
