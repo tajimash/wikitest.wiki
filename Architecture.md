@@ -9,3 +9,5 @@ https://scrapbox.io/tasuwo/ソフトウェアアーキテクチャの歴史
 [やはりお前たちのRepositoryは間違っている](https://qiita.com/mikesorae/items/ff8192fb9cf106262dbf)
 
 [ソースコードで理解するクリーンアーキテクチャ](https://buildersbox.corp-sansan.com/entry/2019/07/10/110000)
+
+[僕とDDDとClean ArchitectureとやっぱりDDD](https://kenfdev.hateblo.jp/entry/2019/07/31/234520)
