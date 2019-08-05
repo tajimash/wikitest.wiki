@@ -68,3 +68,6 @@ https://github.com/thomasbley/php-lambda
 
 『Build your own Neural Network – with PHP!』  
 https://speakerdeck.com/noiselabs/build-your-own-neural-network-with-php
+
+『A practical Introduction to Kubernetes』
+https://www.youtube.com/watch?v=U4UITQxL-ro
