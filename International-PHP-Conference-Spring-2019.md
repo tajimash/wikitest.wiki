@@ -65,6 +65,7 @@ https://github.com/thomasbley/php-lambda
 [『A Year with Progressive Web Apps』](https://speakerdeck.com/antonioperic/a-year-with-progressive-web-apps-number-webinale)  
 
 [『Symfony 4: A new Way to develop Applications』](https://speakerdeck.com/antonioperic/a-year-with-progressive-web-apps-number-webinale)
+https://www.youtube.com/watch?v=8Hv65sWYIxk
 
 『Build your own Neural Network – with PHP!』  
 https://speakerdeck.com/noiselabs/build-your-own-neural-network-with-php
