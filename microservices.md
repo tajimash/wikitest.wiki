@@ -1,3 +1,5 @@
 [PayPay「100億円祭り」を襲うトラブルの数々　AWSでアクセス急増をどう耐えたか](https://techtarget.itmedia.co.jp/tt/news/1907/05/news06.html)
 
 [gumiのCTOが教える、正しいゲーミングWebサーバーの作り方](https://logmi.jp/tech/articles/321471)
+
+[マイクロサービスが開発・運用コストの削減にどう貢献するか考えてみた件](https://qiita.com/takahashisansan/items/7470a14e45aee2b6739f)
