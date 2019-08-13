@@ -8,6 +8,8 @@ https://speakerdeck.com/maximum80/xin-zu-she-yuan-yan-xiu-karahasimeruasiyairuso
 
 https://codezine.jp/article/detail/11626
 
+[富士通ソフトウェアテクノロジーズが7年続けたウオーターフォールを辞めた理由](https://www.atmarkit.co.jp/ait/articles/1908/13/news017.html)
+
 #### book
 [The Agile Samurai](http://www.cs.umss.edu.bo/doc/material/mat_gral_130/the_agile_samurai.pdf)
 
