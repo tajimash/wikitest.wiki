@@ -5,3 +5,5 @@
 [Windows 10のパスワード、24カ月以内に不要へ - 阿久津良和のWindows Weekly Report](https://news.mynavi.jp/article/20190715-windows10report/)
 
 [パスワード認証に取って代わる2段階認証とその未来とは？](https://gigazine.net/news/20190715-getting-2fa-right/)
+
+[パスワード使わず指紋でWebログイン。まずはPixelから](https://pc.watch.impress.co.jp/docs/news/1201494.html)
