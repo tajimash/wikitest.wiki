@@ -23,6 +23,8 @@
 
 [インストールするだけでVSCodeをカッコよくする拡張4つ](https://qiita.com/ksakiyama134/items/8ca98295897dc1280644)
 
+[JavaScript開発者のための優秀なVSCodeツール26選](https://qiita.com/rana_kualu/items/4a4ce6ea7f489dc19f63)
+
 ### Tips
 
 [VS CodeでJavascriptの型判定を行う](https://qiita.com/dbgso/items/137237a0d14503bc3daa)
