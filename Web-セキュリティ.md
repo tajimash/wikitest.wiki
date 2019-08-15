@@ -1,0 +1,1 @@
+[体系的に学ぶモダン Web セキュリティ (#seccamp 全国大会 2019 B5) / Learn Modern Web Security Systematically](https://speakerdeck.com/lmt_swallow/learn-modern-web-security-systematically)
