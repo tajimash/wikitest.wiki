@@ -1,3 +1,5 @@
+[安全なKubernetesクラスタのつくりかた 〜ポリシー編〜](https://blog.cybozu.io/entry/2019/08/15/090000)
+
 [さくらのエンジニアがコンテナ利用術を公開！ 〜「さくらの夕べ Docker/Kubernetesナイト」レポート](https://knowledge.sakura.ad.jp/21870/)
 
 [なぜ､Kubenetesを使う際にSecretを暗号化するのか？](https://dev.classmethod.jp/etc/k8s_secret/)
