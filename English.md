@@ -1,3 +1,5 @@
+[TED Talks with Japanese transcript](https://www.english-video.net/p/ja/1)
+
 [英語ドキュメントが読みやすくなるテクニックで仕様書を読んでみる](https://codezine.jp/article/detail/10304)
 
 [英語で学べる、英語で知識が増やせる海外のサイト10選](https://yuichi-yamamoto.com/englishwebsites)
