@@ -11,6 +11,12 @@
 
 [Techpit](https://www.techpit.jp/)
 
+#### exercism
+
+[exercism](https://exercism.io/)
+
+[exercism.ioでプログラミングを勉強する](https://qiita.com/turmericN/items/e4983edee88efce53a58)
+
 #### IBM Developer
 
 [IBM Developer](https://developer.ibm.com/jp/)
