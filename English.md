@@ -8,7 +8,7 @@
 
 [Newselaについて解説 [登録方法と使い方] [英語多読におすすめ]](https://yuichi-yamamoto.com/newsela)
 
-#### toeic
+#### TOEIC
 [TOEICの鬼ジョイ先生のカリスマ英語をMasaRadioで堪能](https://www.eigonodogutman.com/entry/2019/07/27/131816)
 
 [過去98回TOEICで満点を取得した教師直伝！スコアUPを加速するレベル別勉強法](https://www.kandagaigo.ac.jp/kifl/contents/toeic-how-to-study)
