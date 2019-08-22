@@ -1,3 +1,5 @@
+[コネヒトは技術コミュニティになくてはならない開発組織を目指すために「ス・マイル制度」をはじめました！](https://tech.connehito.com/entry/2019/08/22/111953)
+
 [一休.comでの開発組織改善の取り組みとこれから /improve-ikyu-devlove-x](https://speakerdeck.com/kensuketanaka/improve-ikyu-devlove-x)
 
 [Cultural Capital Theory in Software Engineering](https://speakerdeck.com/hirokidaichi/cultural-capital-theory-in-software-engineering)
