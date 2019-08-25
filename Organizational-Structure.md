@@ -1,3 +1,5 @@
+[あなたは大丈夫？メンタルヘルスに悪影響を及ぼすブラックな職場の特徴5つ](https://www.lifehacker.jp/2019/08/196285mental_health_black.html)
+
 [コネヒトは技術コミュニティになくてはならない開発組織を目指すために「ス・マイル制度」をはじめました！](https://tech.connehito.com/entry/2019/08/22/111953)
 
 [一休.comでの開発組織改善の取り組みとこれから /improve-ikyu-devlove-x](https://speakerdeck.com/kensuketanaka/improve-ikyu-devlove-x)
