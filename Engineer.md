@@ -1,3 +1,5 @@
+[自我.なんか](https://docs.google.com/presentation/d/1fP6glt_PR9mWOznwsyECKQN2dovSKp4xG5hdnREK-24/edit#slide=id.p)
+
 [GMOペパボのエンジニアリング、夏の日の2019](https://tech.pepabo.com/2019/08/22/engineering-at-pepabo-2019/)
 
 [普通のエンジニアが10年でニュータイプや超サイヤ人になれるのか？](https://speakerdeck.com/araitakeshi/pu-tong-falseenziniaga10nian-deniyutaipuyachao-saiyaren-ninarerufalseka?slide=102)
