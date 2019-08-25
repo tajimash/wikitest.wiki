@@ -1,3 +1,5 @@
+[英語の勉強は何から始めたらいい？受験生や社会人で異なる勉強法を解説！](https://www.enjoy-eikaiwa.jp/english-start.html)
+
 [TED Talks with Japanese transcript](https://www.english-video.net/p/ja/1)
 
 [英語ドキュメントが読みやすくなるテクニックで仕様書を読んでみる](https://codezine.jp/article/detail/10304)
