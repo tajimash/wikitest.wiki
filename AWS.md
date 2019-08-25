@@ -1,3 +1,5 @@
+[AWS障害で本当に知っておくべきことと考慮すべきこと](https://hisa-tech.site/2019/08/3399/)
+
 [そんなことあるんだ AWS](https://speakerdeck.com/hieki/sonnakotoarunda-aws)
 
 [AWS chatbot (チャットボット) で コストアラートをSlack通知](https://techblog.timers-inc.com/entry/2019/07/31/aws-chatbot)
