@@ -1,3 +1,13 @@
+[AWS東京リージョンの大規模障害--制御システムにバグ、「パージ」移行に失敗](https://japan.zdnet.com/article/35141745/)
+
+[AWSのAZ(アベイラビリティーゾーン)とは？AZ障害が起きたときどうすればよいのか](https://developers.cyberagent.co.jp/blog/archives/22732/)
+
+[AWSの大規模障害は本当に「クラウドの弱さを露呈した」のか](https://www.watch.impress.co.jp/docs/series/nishida/1203263.html)
+
+[AWSのAZの割り当ては、アカウントごとに違うという話](https://blog.takuros.net/entry/2019/08/26/090220)
+
+[AWS障害対応に見えた利用規約免責の変節点 —サブスク化で重みを増す継続責任](https://www.cloudsign.jp/media/20190826-amazon-outage/)
+
 [AWS障害で本当に知っておくべきことと考慮すべきこと](https://hisa-tech.site/2019/08/3399/)
 
 [そんなことあるんだ AWS](https://speakerdeck.com/hieki/sonnakotoarunda-aws)
