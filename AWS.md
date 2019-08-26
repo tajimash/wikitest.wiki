@@ -1,3 +1,5 @@
+[AWS、東京リージョン23日午後の大規模障害について詳細を報告。冷却システムにバグ、フェイルセーフに失敗、手動操作に切り替えるも反応せず](https://www.publickey1.jp/blog/19/aws23.html)
+
 [AWS東京リージョンの大規模障害--制御システムにバグ、「パージ」移行に失敗](https://japan.zdnet.com/article/35141745/)
 
 [AWSのAZ(アベイラビリティーゾーン)とは？AZ障害が起きたときどうすればよいのか](https://developers.cyberagent.co.jp/blog/archives/22732/)
