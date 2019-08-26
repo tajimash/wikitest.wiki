@@ -1,3 +1,5 @@
+[エンジニアリング組織の設計と実践──「メルペイ」の事例から学ぶ、組織とアーキテクトの関係性とは？](https://techplay.jp/column/709)
+
 [自我.なんか](https://docs.google.com/presentation/d/1fP6glt_PR9mWOznwsyECKQN2dovSKp4xG5hdnREK-24/edit#slide=id.p)
 
 [GMOペパボのエンジニアリング、夏の日の2019](https://tech.pepabo.com/2019/08/22/engineering-at-pepabo-2019/)
