@@ -1,0 +1,1 @@
+[@t_wadaさんのTDD ワークショップを社内で開きました。](https://www.wantedly.com/companies/peraichi15/post_articles/184048)
