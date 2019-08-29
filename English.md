@@ -1,3 +1,5 @@
+[TOEICやビジネス英語で「実用的な英語の運用能力」が獲得できない理由【北村紗衣：大学の英語教育②】](https://gotcha.alc.co.jp/entry/20190829-kitamura-literature-2)
+
 [英語の勉強は何から始めたらいい？受験生や社会人で異なる勉強法を解説！](https://www.enjoy-eikaiwa.jp/english-start.html)
 
 [TED Talks with Japanese transcript](https://www.english-video.net/p/ja/1)
