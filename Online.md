@@ -1,3 +1,5 @@
+[独学でWebサービスを作り起業した僕が選ぶ、オリジナルのサービスを作る時に便利なツール19個](https://note.mu/kazu55555/n/n7898ca35967f)
+
 #### Udemy
 [Automated Software Testing with Puppeteer ](https://www.udemy.com/automated-headless-browser-testing-with-puppeteer/)
 
