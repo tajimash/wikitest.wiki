@@ -1,3 +1,5 @@
+[グーグルが発見！成功するチームに共通する「心理的安全性」のつくり方](https://gendai.ismedia.jp/articles/-/66539)
+
 [あなたは大丈夫？メンタルヘルスに悪影響を及ぼすブラックな職場の特徴5つ](https://www.lifehacker.jp/2019/08/196285mental_health_black.html)
 
 [コネヒトは技術コミュニティになくてはならない開発組織を目指すために「ス・マイル制度」をはじめました！](https://tech.connehito.com/entry/2019/08/22/111953)
