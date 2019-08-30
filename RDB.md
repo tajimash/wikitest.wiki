@@ -1,0 +1,1 @@
+[RDBのトラブルの現場を追え！ ~ 様々な現場を見る ~ / rdb-troubleshooting2](https://speakerdeck.com/soudai/rdb-troubleshooting2)
