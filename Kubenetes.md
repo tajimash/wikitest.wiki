@@ -1,3 +1,5 @@
+[CN Buildpacksが作る未来](https://speakerdeck.com/pyama86/cn-buildpacksgazuo-ruwei-lai)
+
 [Your Kubernetes Journey Starts Here](https://kubernetes.academy)
 
 [安全なKubernetesクラスタのつくりかた 〜ポリシー編〜](https://blog.cybozu.io/entry/2019/08/15/090000)
