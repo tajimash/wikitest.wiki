@@ -1,3 +1,5 @@
+[時を正しく扱うためのシステム設計](https://speakerdeck.com/pictiny/shi-wozheng-sikuxi-utamefalsesisutemushe-ji)
+
 [Protocol Buffersのスキーマを利用した開発](https://speakerdeck.com/sonatard/protocol-buffersfalsesukimawoli-yong-sitakai-fa)
 
 [Web API に秩序を与える Protocol Buffers / Protocol Buffers for Web API #builderscon](https://speakerdeck.com/south37/protocol-buffers-for-web-api-number-builderscon)
