@@ -1,3 +1,5 @@
+[ビジネスの構造を扱うアーキテクチャとユーザとの接点を扱うアーキテクチャ #builderscon](https://speakerdeck.com/a_suenami/hisinesufalsegou-zao-woxi-uakitekutiyatoyusatofalsejie-dian-woxi-uakitekutiya-number-builderscon)
+
 [ドメイン駆動設計という設計スタイル](https://www.slideshare.net/masuda220/focus-ondomainlogic)
 
 [DDD、CQRS(+ES)まわりの実装、参考ページまとめ](https://dev.classmethod.jp/planning/ddd-cqrs-summery/)
