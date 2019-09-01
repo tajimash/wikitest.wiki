@@ -1,3 +1,5 @@
+[AWS Summit 2019 (Tokyo / Osaka) のセッションの資料と動画](https://aws.amazon.com/jp/summits/tokyo-osaka-2019-report/)
+
 [AWS大障害、冗長構成でも障害あったと公式に認める](https://tech.nikkeibp.co.jp/atcl/nxt/news/18/05816/)
 
 [AWS、東京リージョン23日午後の大規模障害について詳細を報告。冷却システムにバグ、フェイルセーフに失敗、手動操作に切り替えるも反応せず](https://www.publickey1.jp/blog/19/aws23.html)
