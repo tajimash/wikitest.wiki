@@ -1,3 +1,5 @@
+[過去の失敗例から再考するモデル駆動設計](https://speakerdeck.com/j5ik2o/guo-qu-falseshi-bai-li-karazai-kao-surumoderuqu-dong-she-ji)
+
 [ビジネスの構造を扱うアーキテクチャとユーザとの接点を扱うアーキテクチャ #builderscon](https://speakerdeck.com/a_suenami/hisinesufalsegou-zao-woxi-uakitekutiyatoyusatofalsejie-dian-woxi-uakitekutiya-number-builderscon)
 
 [ドメイン駆動設計という設計スタイル](https://www.slideshare.net/masuda220/focus-ondomainlogic)
