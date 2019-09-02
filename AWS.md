@@ -1,3 +1,5 @@
+[LPOとかABテストの運営、管理方法](https://note.mu/fumilito/n/n60a4fc6ea10b)
+
 [AWS Summit 2019 (Tokyo / Osaka) のセッションの資料と動画](https://aws.amazon.com/jp/summits/tokyo-osaka-2019-report/)
 
 [AWS大障害、冗長構成でも障害あったと公式に認める](https://tech.nikkeibp.co.jp/atcl/nxt/news/18/05816/)
