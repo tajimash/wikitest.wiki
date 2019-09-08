@@ -1,3 +1,5 @@
+[マイクロサービスで管理画面が乱立する問題と対策](https://medium.com/finc-engineering/microservices-admin-tools-7b8f6c73b14a)
+
 [PayPayの100億円キャンペーンを支える技術](https://logmi.jp/tech/articles/321648)
 
 [Why our team cancelled our move to microservices](https://medium.com/@steven.lemon182/why-our-team-cancelled-our-move-to-microservices-8fd87898d952)
