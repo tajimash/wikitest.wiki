@@ -1,3 +1,5 @@
+[10年モノのサービスをアーキテクチャから再設計─はてなブックマークがScalaとDDDを使う理由](https://employment.en-japan.com/engineerhub/entry/2019/09/05/103000)
+
 [DDD学習指導要項 [Draft 2]](https://speakerdeck.com/tanaka9230/dddxue-xi-zhi-dao-yao-xiang-draft-2)
 
 [過去の失敗例から再考するモデル駆動設計](https://speakerdeck.com/j5ik2o/guo-qu-falseshi-bai-li-karazai-kao-surumoderuqu-dong-she-ji)
