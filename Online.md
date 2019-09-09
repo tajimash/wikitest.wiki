@@ -1,3 +1,5 @@
+[Gooleのオンライン講座が開講。無料＆思い立った時に始められるのもうれしい](https://www.lifehacker.jp/2019/09/197975free_online_courses_from_google.html)
+
 [独学でWebサービスを作り起業した僕が選ぶ、オリジナルのサービスを作る時に便利なツール19個](https://note.mu/kazu55555/n/n7898ca35967f)
 
 #### Udemy
