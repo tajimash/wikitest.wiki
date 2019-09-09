@@ -1,3 +1,5 @@
+[設計の楽しさを伝えたい！「Mix Leap Study 特別編 レガシーをぶっつぶせ。現場でDDD！」を開催しました](https://techblog.yahoo.co.jp/entry/20190909749503/)
+
 [DDD導入に踏み切れない方へ贈る「2層 + CQS アーキテクチャ(Flyweight DDD)」](https://speakerdeck.com/hirodragon112/ddddao-ru-nita-miqie-renaifang-hezeng-ru-2ceng-plus-cqs-akitekutiya-flyweight-ddd)
 
 [複雑な条件と戦う](https://speakerdeck.com/tooppoo/fu-za-natiao-jian-tozhan-u)
