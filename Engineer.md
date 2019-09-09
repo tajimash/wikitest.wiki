@@ -1,3 +1,5 @@
+[A Senior Engineer's CheckList](https://littleblah.com/post/2019-09-01-senior-engineer-checklist/)
+
 [一人から始めるWebアクセシビリティ](https://slack-files.com/T097LSLJK-F8AGTE44D-d0b2edda82)
 
 [エンジニアリング組織の設計と実践──「メルペイ」の事例から学ぶ、組織とアーキテクトの関係性とは？](https://techplay.jp/column/709)
