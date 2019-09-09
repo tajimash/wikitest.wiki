@@ -1,3 +1,7 @@
+[DDD導入に踏み切れない方へ贈る「2層 + CQS アーキテクチャ(Flyweight DDD)」](https://speakerdeck.com/hirodragon112/ddddao-ru-nita-miqie-renaifang-hezeng-ru-2ceng-plus-cqs-akitekutiya-flyweight-ddd)
+
+[複雑な条件と戦う](https://speakerdeck.com/tooppoo/fu-za-natiao-jian-tozhan-u)
+
 [オブジェクト指向プログラミングを学ぶための推薦図書](https://masuda220.hatenablog.com/entry/2019/09/07/112257)
 
 [10年モノのサービスをアーキテクチャから再設計─はてなブックマークがScalaとDDDを使う理由](https://employment.en-japan.com/engineerhub/entry/2019/09/05/103000)
