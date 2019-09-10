@@ -1,3 +1,5 @@
+[スタートアップのためのコンテナ入門 – AWS Fargate 編](https://aws.amazon.com/jp/blogs/startup/techblog-container-fargate-1/)
+
 [2019年8月23日に発生したAWS障害に関する ホワイトペーパーを公開いたしました](http://info.serverworks.co.jp/l/310441/2019-09-04/cwmjk6)
 
 [LPOとかABテストの運営、管理方法](https://note.mu/fumilito/n/n60a4fc6ea10b)
