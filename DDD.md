@@ -1,3 +1,5 @@
+[ドメインモデルのつくり方 #5000dai](https://speakerdeck.com/a_suenami/domeinmoderufalsetukurifang-number-5000dai)
+
 [設計の楽しさを伝えたい！「Mix Leap Study 特別編 レガシーをぶっつぶせ。現場でDDD！」を開催しました](https://techblog.yahoo.co.jp/entry/20190909749503/)
 
 [DDD導入に踏み切れない方へ贈る「2層 + CQS アーキテクチャ(Flyweight DDD)」](https://speakerdeck.com/hirodragon112/ddddao-ru-nita-miqie-renaifang-hezeng-ru-2ceng-plus-cqs-akitekutiya-flyweight-ddd)
