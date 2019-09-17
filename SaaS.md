@@ -1,0 +1,1 @@
+[［Googleイベント］SaaSへの不可避な流れ.pptx](https://cloud.app.box.com/s/31mga491jgeyeh02efmaxb4ba37bxtpy)
