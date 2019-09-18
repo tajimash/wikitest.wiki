@@ -1,3 +1,5 @@
+[心理的安全性とソフトウェア化する社会/ Psychological Safety and Software-based Society](https://speakerdeck.com/hirokidaichi/psychological-safety-and-software-based-society)
+
 [A Senior Engineer's CheckList](https://littleblah.com/post/2019-09-01-senior-engineer-checklist/)
 
 [一人から始めるWebアクセシビリティ](https://slack-files.com/T097LSLJK-F8AGTE44D-d0b2edda82)
