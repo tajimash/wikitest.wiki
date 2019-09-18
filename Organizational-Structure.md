@@ -1,3 +1,5 @@
+[国内IT人材が不足、生産性向上で課題を解決する「ローコード開発」とは](https://www.atmarkit.co.jp/ait/articles/1909/17/news005.html)
+
 [20190917 inevitable tech_saas_publish ](https://www.slideshare.net/hide69oz/20190917-inevitable-techsaaspublish)
 
 [グーグルが発見！成功するチームに共通する「心理的安全性」のつくり方](https://gendai.ismedia.jp/articles/-/66539)
