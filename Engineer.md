@@ -1,3 +1,5 @@
+[ITエンジニアの評価が低い本当の理由](https://tech.nikkeibp.co.jp/atcl/nxt/column/18/00361/00012/)
+
 [心理的安全性とソフトウェア化する社会/ Psychological Safety and Software-based Society](https://speakerdeck.com/hirokidaichi/psychological-safety-and-software-based-society)
 
 [A Senior Engineer's CheckList](https://littleblah.com/post/2019-09-01-senior-engineer-checklist/)
