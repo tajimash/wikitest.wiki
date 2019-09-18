@@ -1,3 +1,5 @@
+[「経営目線の理解」がエンジニア人生にもたらすもの Battle Conference U30 2019 基調講演 Part2](https://logmi.jp/tech/articles/321900)
+
 [ITエンジニアの評価が低い本当の理由](https://tech.nikkeibp.co.jp/atcl/nxt/column/18/00361/00012/)
 
 [心理的安全性とソフトウェア化する社会/ Psychological Safety and Software-based Society](https://speakerdeck.com/hirokidaichi/psychological-safety-and-software-based-society)
