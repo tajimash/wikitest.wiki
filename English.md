@@ -1,3 +1,5 @@
+[英語ビジネスメールの書き方 ＜シンプルな文章＞](https://doc.pioneer-star.net/entry/15)
+
 [プログラミング必須英単語600+](http://progeigo.org/learning/essential-words-600-plus/)
 
 [TOEICやビジネス英語で「実用的な英語の運用能力」が獲得できない理由【北村紗衣：大学の英語教育②】](https://gotcha.alc.co.jp/entry/20190829-kitamura-literature-2)
