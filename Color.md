@@ -1,0 +1,1 @@
+[CopyPalette](https://copypalette.netlify.com)
