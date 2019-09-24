@@ -1,3 +1,5 @@
+[.NET Core 3.0 で gRPC がシームレスに統合されて素晴らしい件](https://blog.ecbeing.tech/entry/2019/09/24/114040)
+
 [時を正しく扱うためのシステム設計](https://speakerdeck.com/pictiny/shi-wozheng-sikuxi-utamefalsesisutemushe-ji)
 
 [Protocol Buffersのスキーマを利用した開発](https://speakerdeck.com/sonatard/protocol-buffersfalsesukimawoli-yong-sitakai-fa)
