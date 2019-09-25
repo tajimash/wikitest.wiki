@@ -1,3 +1,5 @@
+[「分散システムフレームワーク」としてのKubernetes](https://logmi.jp/tech/articles/321940)
+
 [Introduction to Kubernetes](https://cybozu.github.io/introduction-to-kubernetes/)
 
 [GKEとIstioを使ってテスト環境を増殖させた話 | Geppoプロダクトブログ](https://note.mu/kashitaka/n/n23e97aa72c30)
