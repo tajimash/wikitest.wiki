@@ -1,3 +1,5 @@
+[DDDとRDRAを組み合わせて使うには](https://speakerdeck.com/j5ik2o/dddtordrawozu-mihe-waseteshi-uniha)
+
 [ドメインモデルのつくり方 #5000dai](https://speakerdeck.com/a_suenami/domeinmoderufalsetukurifang-number-5000dai)
 
 [設計の楽しさを伝えたい！「Mix Leap Study 特別編 レガシーをぶっつぶせ。現場でDDD！」を開催しました](https://techblog.yahoo.co.jp/entry/20190909749503/)
