@@ -1,3 +1,5 @@
+[エンジニアがフォローすべき、エンジニアのTwitterアカウント15選](https://codelearn.jp/articles/engineer_twitter/)
+
 [なぜエンジニアは経営目線を身につけるべきなのか？ Battle Conference U30 2019 基調講演 Part1 ](https://logmi.jp/tech/articles/321848)
 
 [ITエンジニアの評価が低い本当の理由](https://tech.nikkeibp.co.jp/atcl/nxt/column/18/00361/00012/)
