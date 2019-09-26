@@ -1,3 +1,5 @@
+[英語で交通案内は3つのポイントを覚えておけばOK！／『英語がダメでも楽に話せる! アラフォーKayoのおもてなし英会話』③](https://ddnavi.com/serial/565702/a/)
+
 [英語ビジネスメールの書き方 ＜シンプルな文章＞](https://doc.pioneer-star.net/entry/15)
 
 [プログラミング必須英単語600+](http://progeigo.org/learning/essential-words-600-plus/)
