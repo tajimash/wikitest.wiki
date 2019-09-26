@@ -1,0 +1,1 @@
+[WebIDE「Eclipse Che 7」正式リリース。VSCodeの拡張機能に対応、開発環境asコードの実現、Kubernetesへのデプロイ対応など](https://www.publickey1.jp/blog/19/webideeclipse_che_7vscodeaskubernetes.html)
