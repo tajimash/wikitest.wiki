@@ -18,6 +18,8 @@
 
 #### Puppeteer
 
+[Puppeteerv1.20.0](https://pptr.dev)
+
 [puppeteer初心者がTwitterブックマークをエクスポートするツールを作りながら、使い方をまとめてみた](https://qiita.com/kira_puka/items/cf6da5ad1b9bdb7ace95)
 
 [Puppeteer API Tip-Of-Tree](https://github.com/GoogleChrome/puppeteer/blob/master/docs/api.md)
