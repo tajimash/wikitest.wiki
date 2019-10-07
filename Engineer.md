@@ -1,3 +1,5 @@
+[チームで働くための知識体系としての「心理的安全性」](https://dev.classmethod.jp/etc/body-of-knowledge-for-working-in-a-team/)
+
 [エンジニアがフォローすべき、エンジニアのTwitterアカウント15選](https://codelearn.jp/articles/engineer_twitter/)
 
 [なぜエンジニアは経営目線を身につけるべきなのか？ Battle Conference U30 2019 基調講演 Part1 ](https://logmi.jp/tech/articles/321848)
