@@ -1,0 +1,1 @@
+[wsl2をインストールしてwindows上でlinuxを使いこなそう](https://www.geekfeed.co.jp/geekblog/wsl2-with-windows10-insider-preview-build)
