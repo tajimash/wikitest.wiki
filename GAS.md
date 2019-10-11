@@ -1,0 +1,1 @@
+[Slack APIとGASでオフィス来客対応を20倍速！！](https://tech.smartcamp.co.jp/entry/slack-gas-office-automation)
