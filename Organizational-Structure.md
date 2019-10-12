@@ -1,3 +1,5 @@
+[Developers.IO 2019 in OSAKAで「チームを作りながら サービスイン・プロダクトを開発した話」を話しました #cmdevio](https://dev.classmethod.jp/agile/developers-io-2019-in-osaka-team-building-in-service-in/)
+
 [1on1を組織に定着させるための5つのポイント：1on1をただちに形骸化させる「呪いの言葉」を口にしていませんか？](http://www.nakahara-lab.net/blog/archive/10723)
 
 [国内IT人材が不足、生産性向上で課題を解決する「ローコード開発」とは](https://www.atmarkit.co.jp/ait/articles/1909/17/news005.html)
