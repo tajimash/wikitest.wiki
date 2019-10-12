@@ -1,1 +1,1 @@
-[PyconJP 2019 資料まとめ（暫定）](https://number09.hateblo.jp/entry/2019/09/16/212223)
+[PyCon JP 2019](https://pyconjp.connpass.com/event/135734/presentation/)
