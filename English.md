@@ -1,3 +1,5 @@
+[3つのサイト（英語学習、おすすめ）翻訳周りの英語](https://royo170.hatenablog.com/entry/new_tools_for_learning)
+
 [英語で交通案内は3つのポイントを覚えておけばOK！／『英語がダメでも楽に話せる! アラフォーKayoのおもてなし英会話』③](https://ddnavi.com/serial/565702/a/)
 
 [英語ビジネスメールの書き方 ＜シンプルな文章＞](https://doc.pioneer-star.net/entry/15)
