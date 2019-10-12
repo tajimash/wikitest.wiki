@@ -1,3 +1,5 @@
+[「割れ窓」を増やさないためのコード設計 / design not to broke additional window](https://speakerdeck.com/hgsgtk/design-not-to-broke-additional-window)
+
 [Code Complete](https://speakerdeck.com/pictiny/shi-wozheng-sikuxi-utamefalsesisutemushe-ji)
 
 [リーダブルコード要約/Digest 「The Art of Readable Code」 ](https://gist.github.com/AKB428/b8970cea987577ec93c2)
