@@ -1,3 +1,5 @@
+[テストを書きたくない話 / I don't want to write tests](https://speakerdeck.com/kishida/i-dont-want-to-write-tests)
+
 [20年後のソフトウェアテストの話をしよう / Software Testing for 20 years later](https://speakerdeck.com/yumu19/software-testing-for-20-years-later)
 
 [組織にテストを書く文化を根付かせる戦略と戦術（2019夏版） / Strategy and Tactics of Building Automated Testing Culture into Organization 2019 Summer Edition](https://speakerdeck.com/twada/strategy-and-tactics-of-building-automated-testing-culture-into-organization-2019-summer-edition)
