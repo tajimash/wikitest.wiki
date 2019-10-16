@@ -1,3 +1,5 @@
+[PHPカンファレンス沖縄2019にBASEが協賛&3名のメンバーが登壇しました](https://devblog.thebase.in/entry/2019/10/16/143303)
+
 [世界一わかりやすいClean Architecture](https://www.nuits.jp/entry/easiest-clean-architecture-2019-09)
 
 [実践クリーンアーキテクチャ with Java](https://nrslib.com/clean-architecture-with-java/)
