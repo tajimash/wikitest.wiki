@@ -1,3 +1,5 @@
+[Vanilla JavaScript and HTML - No frameworks. No libraries. No problem.](https://johnpapa.net/render-html-2/)
+
 [バニラJavaScriptを選択する](https://www.publickey1.jp/blog/14/javascript_8.html)
 
 ## Replace jQuery
