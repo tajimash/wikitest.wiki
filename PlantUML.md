@@ -1,0 +1,1 @@
+[AWS 構成図を PlantUML で描画できる『AWS-PlantUML』の紹介](http://blog.serverworks.co.jp/tech/2019/10/17/aws-plantuml/)
