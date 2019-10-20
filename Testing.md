@@ -1,3 +1,5 @@
+[複数条件の組み合わせによるテストケース数爆発と戦うPairwise(ペアワイズ)法とそれを支えるツール「PICT」](https://dev.classmethod.jp/testing/pairwise-testing-with-pict/)
+
 [テストを書きたくない話 / I don't want to write tests](https://speakerdeck.com/kishida/i-dont-want-to-write-tests)
 
 [20年後のソフトウェアテストの話をしよう / Software Testing for 20 years later](https://speakerdeck.com/yumu19/software-testing-for-20-years-later)
