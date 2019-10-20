@@ -1,3 +1,5 @@
+[マイクロサービスが注目される理由　導入検討に向けて気を付けるべきポイント (1/3)](https://www.atmarkit.co.jp/ait/articles/1910/18/news005.html)
+
 [夜のよい睡眠に向けたエンジニアガイド](https://www.infoq.com/jp/articles/engineers-guide-to-sleep/)
 
 [マイクロサービスで管理画面が乱立する問題と対策](https://medium.com/finc-engineering/microservices-admin-tools-7b8f6c73b14a)
