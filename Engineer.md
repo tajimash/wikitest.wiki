@@ -1,3 +1,5 @@
+[個人的に超絶為になったので新人エンジニアに勧めたい記事まとめ](https://qiita.com/shimajiri/items/501828dc8d589e214470)
+
 [チームで働くための知識体系としての「心理的安全性」](https://dev.classmethod.jp/etc/body-of-knowledge-for-working-in-a-team/)
 
 [エンジニアがフォローすべき、エンジニアのTwitterアカウント15選](https://codelearn.jp/articles/engineer_twitter/)
