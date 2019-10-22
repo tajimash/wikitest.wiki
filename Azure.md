@@ -1,0 +1,1 @@
+[Web AppsのCI/CDをAzure DevOpsで組んでみた](https://tech-blog.cloud-config.jp/2019-10-21-cicd-of-webapps-with-azure-devops/)
