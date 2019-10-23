@@ -1,3 +1,5 @@
+[マイクロサービスアーキテクチャのデータベースではどうやってトランザクションを実現するの？](https://tech-blog.cloud-config.jp/2019-10-23-microservice-database-transaction-problem/)
+
 [マイクロサービスアーキテクチャにおけるDatabase per serviceパターン、そしてその整合性の取り方について](https://tech-blog.cloud-config.jp/2019-10-21-microservice-architecture-database-consistency/)
 
 [マイクロサービスが注目される理由　導入検討に向けて気を付けるべきポイント (1/3)](https://www.atmarkit.co.jp/ait/articles/1910/18/news005.html)
