@@ -1,3 +1,5 @@
+[現段階のKubernetesに望むこと](https://www.orangeitems.com/entry/2019/10/28/152026)
+
 [「分散システムフレームワーク」としてのKubernetes](https://logmi.jp/tech/articles/321940)
 
 [Introduction to Kubernetes](https://cybozu.github.io/introduction-to-kubernetes/)
