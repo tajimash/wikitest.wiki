@@ -1,3 +1,5 @@
+[Dockerについて深くまとめてみた - その2 Docker周辺ツール(Docker Compose,Kubernetes)編](https://blog.ecbeing.tech/entry/2019/10/28/114000)
+
 [現段階のKubernetesに望むこと](https://www.orangeitems.com/entry/2019/10/28/152026)
 
 [「分散システムフレームワーク」としてのKubernetes](https://logmi.jp/tech/articles/321940)
