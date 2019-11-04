@@ -13,6 +13,8 @@
 [microsoft/vscode-dev-containers](https://github.com/microsoft/vscode-dev-containers/tree/master/containers)
 
 ## Extention
+[2019年時点で僕のVSCode(Visual Studio Code）に入ってるプラグインや設定を紹介します](https://shibajuku.net/vscode-plugin-settings/)
+
 [VSCodeのオススメ拡張機能 24 選 (とTipsをいくつか)](https://qiita.com/sensuikan1973/items/74cf5383c02dbcd82234)
 
 [VSCode (Visual Studio Code)で簡単に履歴・バックアップが取れる拡張機能「Local History」が便利](https://www.karelie.net/vscode-backup-local-history/)
