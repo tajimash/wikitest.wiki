@@ -1,3 +1,5 @@
+[Text Synth](http://textsynth.org)
+
 [人工知能（AI）とは | ノートで伝える機械学習入門シリーズ](https://www.youtube.com/watch?reload=9&v=62HftfNcH6U)
 
 [高精度でテキスト分類を行えるAIの環境を用意しました【BERT】](https://blog.takuya-andou.com/entry/bert)
