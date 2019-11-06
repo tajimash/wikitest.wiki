@@ -1,0 +1,1 @@
+[GoogleスプレッドシートでアプリライクなWebサイトがつくれる「Glide」](https://itnews.org/news_contents/product-glide)
