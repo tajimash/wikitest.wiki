@@ -1,0 +1,1 @@
+[OKR運用失敗の3つの理由―、なぜ高すぎる目標が逆効果になるのか](https://coralcap.co/2019/11/three-reasons-okrs-backfire/)
