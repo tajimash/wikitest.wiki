@@ -1,3 +1,5 @@
+[機械学習／深層学習～統計学／データサイエンス、毎日10分×1カ月で学べる無償動画 (1/2)](https://www.atmarkit.co.jp/ait/articles/1911/07/news033.html)
+
 [Text Synth](http://textsynth.org)
 
 [人工知能（AI）とは | ノートで伝える機械学習入門シリーズ](https://www.youtube.com/watch?reload=9&v=62HftfNcH6U)
