@@ -1,3 +1,5 @@
+[エンジニアリング組織の基礎知識 / Basic knowledge of engineering organization](https://speakerdeck.com/nari_ex/basic-knowledge-of-engineering-organization)
+
 [Developers.IO 2019 in OSAKAで「チームを作りながら サービスイン・プロダクトを開発した話」を話しました #cmdevio](https://dev.classmethod.jp/agile/developers-io-2019-in-osaka-team-building-in-service-in/)
 
 [1on1を組織に定着させるための5つのポイント：1on1をただちに形骸化させる「呪いの言葉」を口にしていませんか？](http://www.nakahara-lab.net/blog/archive/10723)
