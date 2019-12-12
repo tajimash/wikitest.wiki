@@ -22,6 +22,8 @@
 
 #### Puppeteer
 
+[Docker + Puppeteer を使ったテスト自動化の入門体験記](https://techracho.bpsinc.jp/ebi/2019_12_11/76458)
+
 [puppeteerでスクレイピング](https://qiita.com/tomi_linka/items/a68cf7840c3da002c6e0)
 
 [Puppeteerv1.20.0](https://pptr.dev)
