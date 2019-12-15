@@ -1,3 +1,5 @@
+[独りで挑むDDDの限界と それでもやる意味](https://docs.google.com/presentation/d/1TanWitAAEOSLi5ReERpL9s8meBA0rA-68wItVEMiWio/edit#slide=id.g7abaa9a4ca_2_31)
+
 [DDDとRDRAを組み合わせて使うには](https://speakerdeck.com/j5ik2o/dddtordrawozu-mihe-waseteshi-uniha)
 
 [ドメインモデルのつくり方 #5000dai](https://speakerdeck.com/a_suenami/domeinmoderufalsetukurifang-number-5000dai)
