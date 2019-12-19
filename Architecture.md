@@ -1,3 +1,5 @@
+[マイクロサービスにクリーンアーキテクチャを採用する上で考えたこと](https://tech.mercari.com/entry/2019/12/19/100000)
+
 [クリーンアーキテクチャの考え方にもとづく Laravel との付き合い方 #phpconokinawa](https://www.slideshare.net/ShoheiOkada/laravel-phpconokinawa)
 
 [PHPカンファレンス沖縄2019にBASEが協賛&3名のメンバーが登壇しました](https://devblog.thebase.in/entry/2019/10/16/143303)
