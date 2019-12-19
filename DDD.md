@@ -1,3 +1,7 @@
+[ドメイン駆動設計で貧乏を爆殺する](https://qiita.com/MinoDriven/items/39103fba2c7bb8f01e5c)
+
+[ドメイン駆動設計#1 Advent Calendar 2019](https://qiita.com/advent-calendar/2019/ddd-1)
+
 [独りで挑むDDDの限界と それでもやる意味](https://docs.google.com/presentation/d/1TanWitAAEOSLi5ReERpL9s8meBA0rA-68wItVEMiWio/edit#slide=id.g7abaa9a4ca_2_31)
 
 [DDDとRDRAを組み合わせて使うには](https://speakerdeck.com/j5ik2o/dddtordrawozu-mihe-waseteshi-uniha)
