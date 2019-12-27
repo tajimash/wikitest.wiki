@@ -1,3 +1,5 @@
+[【年末大掃除】.mdをCI/CDで整理する](https://tech-blog.optim.co.jp/entry/2019/12/25/173000)
+
 [【週刊 Kubernetes 連載】ミニマリストのための CI/CD パイプライン！！](https://tech.zeals.co.jp/entry/kubernetes-cd-pipeline)
 
 [CI/CDのエキスパートが解説：CI/CDとは何か？ なぜ今、必要とされるのか？](https://codezine.jp/article/detail/11083)
