@@ -13,6 +13,8 @@
 [microsoft/vscode-dev-containers](https://github.com/microsoft/vscode-dev-containers/tree/master/containers)
 
 ## Extention
+[VS Code ネタ詰め合わせ](https://qiita.com/wraith13/items/9b7da9e2c2355f7573dd#自分的に-vs-code-の二大拡張-ステマ注意)
+
 [[VSCode] REST Client は変数を使うとAPIの環境やパラメータ変更が楽になる！](https://dev.classmethod.jp/tool/vscode-rest-client-is-good/)
 
 [2019年時点で僕のVSCode(Visual Studio Code）に入ってるプラグインや設定を紹介します](https://shibajuku.net/vscode-plugin-settings/)
