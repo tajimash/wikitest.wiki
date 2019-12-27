@@ -1,3 +1,5 @@
+[エンジニアだけが優遇されるのではない組織をつくりたい](https://yunon-phys.hatenadiary.com/entry/2019/12/17/070000)
+
 [エンジニアリング組織の基礎知識 / Basic knowledge of engineering organization](https://speakerdeck.com/nari_ex/basic-knowledge-of-engineering-organization)
 
 [Developers.IO 2019 in OSAKAで「チームを作りながら サービスイン・プロダクトを開発した話」を話しました #cmdevio](https://dev.classmethod.jp/agile/developers-io-2019-in-osaka-team-building-in-service-in/)
