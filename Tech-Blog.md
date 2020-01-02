@@ -1,3 +1,5 @@
+[テックブログを1年間運用してみて](https://tech-blog.optim.co.jp/entry/2019/12/27/180000)
+
 [テックブログまとめ](http://techblog-matome.site/)
 
 [150社のTechブログを分析して見えた、エンジニアが今転職するべき企業ランキング！（データ&クローラーも全公開）](https://note.mu/chanmoro/n/n4473f2f14a12)
