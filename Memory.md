@@ -1,0 +1,1 @@
+[放置しておくだけでメモリの使用を激減させてくれるフリーソフト「Reduce Memory」](https://gigazine.net/news/20200102-reduce-memory-review/)
