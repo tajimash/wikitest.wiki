@@ -1,0 +1,1 @@
+[IT初心者がAmazon Forecast を使ってシャンプーの売上傾向を予測【誰でも出来る】](https://qiita.com/JJ33/items/582a2fc37ce267286dce)
