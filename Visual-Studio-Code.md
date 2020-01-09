@@ -9,6 +9,8 @@
 
 [Visual Studio CodeでSpring Bootのデバッグをやってみる](http://undersourcecode.hatenablog.com/entry/2018/01/11/223440)
 
+[Visual Studio CodeのJava環境が強化。Call Hierarchyで呼び出し元を次々にドリルダウン、変数が特定の値になると自動停止するデバッガ新機能など](https://www.publickey1.jp/blog/20/visual_studio_codejavacall_hierarchy.html)
+
 ## Remote Development with VS Code
 [Dockerで立ち上げた開発環境をVS Codeで開く!](https://qiita.com/yoskeoka/items/01c52c069123e0298660)
 
