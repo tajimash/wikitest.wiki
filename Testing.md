@@ -10,6 +10,8 @@
 
 [なぜE2Eテストでidを使うべきではないのか](https://engineering.autify.com/ja/posts/why-id-should-not-be-used/)
 
+[打鍵テストをCIで回す：Cypress on GitHub Actions](https://future-architect.github.io/articles/20200115/)
+
 [PhalconとPHPUnitの統合](https://docs.phalconphp.com/3.4/ja-jp/unit-testing)
 [Node.js で selenium-webdriver と chromedriver を使って Chrome ブラウザを自動操作してみる](http://neos21.hatenablog.com/entry/2019/01/14/080000)
 
