@@ -1,3 +1,5 @@
+[この英単語を覚えるだけで、英文の９割は読めるようになるという話【NGSL,NAWL,TSL,BSL】](https://note.com/kawanjin01/n/na861d9264699)
+
 [3つのサイト（英語学習、おすすめ）翻訳周りの英語](https://royo170.hatenablog.com/entry/new_tools_for_learning)
 
 [英語で交通案内は3つのポイントを覚えておけばOK！／『英語がダメでも楽に話せる! アラフォーKayoのおもてなし英会話』③](https://ddnavi.com/serial/565702/a/)
