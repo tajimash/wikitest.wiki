@@ -1,0 +1,1 @@
+[JDLA E資格の受験体験記（試験問題・勉強法・難易度・感想など）](https://www.book-buku-bucky.com/entry/E%E8%B3%87%E6%A0%BC%E3%80%81%E5%8B%89%E5%BC%B7%E6%B3%95%E3%80%81%E9%9B%A3%E6%98%93%E5%BA%A6%E3%80%81%E6%84%9F%E6%83%B3%E3%81%AA%E3%81%A9)
