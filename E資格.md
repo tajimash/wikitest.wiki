@@ -1,3 +1,5 @@
+[JDLA E資格対策　応用数学編](https://qiita.com/arajiru/items/66b38a19a00ea001882e)
+
 [【E資格】Part1 応用数学](https://qiita.com/teatake/items/508f1eba2393b8bd12f4)
 
 [DeepLearning資格試験[JDLA - E資格]勉強ノート: 応用数学編](https://qiita.com/jabberwocky0139/items/09ff2a8279cb2a611695)
