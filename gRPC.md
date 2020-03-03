@@ -1,0 +1,1 @@
+[gRPC Internal - gRPC の設計と内部実装から見えてくる世界](https://www.wantedly.com/companies/wantedly/post_articles/219429)
