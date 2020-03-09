@@ -1,3 +1,5 @@
+[技術用語を比喩から学ぼう ! - 第 1 回「疎結合」](https://aws.amazon.com/jp/builders-flash/202003/metaphor-loose-coupling/)
+
 [AWS Lambdaのアプリケーション作成を使ってCI/CDパイプラインを一気に構築](https://qiita.com/shonansurvivors/items/b223fbb362aed3c1c536)
 
 [スタートアップのためのコンテナ入門 – AWS Fargate 編](https://aws.amazon.com/jp/blogs/startup/techblog-container-fargate-1/)
