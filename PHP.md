@@ -17,3 +17,5 @@
 
 ## Change Log
 [PHP7.3の変更点](https://techblog.gmo-ap.jp/2019/06/21/php7-3/)
+
+[PHP7.4の変更点](https://techblog.gmo-ap.jp/2020/04/01/php74/)
